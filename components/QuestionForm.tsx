@@ -94,10 +94,10 @@ export default function QuestionForm({ questions, onSubmit, loading = false }: P
           disabled={!allAnswered || loading}
           className={[
             "flex items-center justify-center gap-2 rounded-full px-8 py-3 text-sm font-semibold",
-            "transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sepia",
+            "transition-colors border-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sepia",
             allAnswered && !loading
-              ? "bg-sepia text-cream hover:bg-sepia-hover"
-              : "bg-tan text-brown-light cursor-not-allowed",
+              ? "bg-sepia text-cream hover:bg-sepia-hover border-sepia"
+              : "bg-tan text-brown-light cursor-not-allowed border-tan",
           ].join(" ")}
         >
           {loading ? (
