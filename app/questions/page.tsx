@@ -57,10 +57,10 @@ export default function QuestionsPage() {
 
       <div className="flex flex-col gap-2">
         <h1 className="font-serif text-2xl font-semibold text-brown">
-          Share your memories
+          Поделитесь воспоминаниями
         </h1>
         <p className="text-sm text-brown-mid">
-          Answer as much or as little as you like — there are no wrong answers.
+          Отвечайте столько, сколько захочется — неправильных ответов не бывает.
         </p>
       </div>
 

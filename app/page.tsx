@@ -20,11 +20,11 @@ export default function Home() {
 
       <div className="flex flex-col gap-2">
         <h1 className="font-serif text-2xl font-semibold text-brown">
-          Upload a photo
+          Загрузите фотографию
         </h1>
         <p className="text-sm text-brown-mid">
-          Choose a photo that holds a memory. We&apos;ll ask you a few questions,
-          then turn your answers into a personal story.
+          Выберите фото, в котором живёт воспоминание. Мы зададим несколько вопросов
+          и превратим ваши ответы в личную историю.
         </p>
       </div>
 

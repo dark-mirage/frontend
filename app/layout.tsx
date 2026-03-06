@@ -14,8 +14,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Photo Memory",
-  description: "Upload a photo and let AI turn your memories into a personal story.",
+  title: "Фото-память",
+  description: "Загрузите фото, и ИИ превратит ваши воспоминания в личную историю.",
 };
 
 export default function RootLayout({

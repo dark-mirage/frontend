@@ -2,9 +2,9 @@ import { Check } from "lucide-react";
 import type { AppStep } from "@/types";
 
 const STEPS: { id: AppStep; label: string }[] = [
-  { id: "upload",    label: "Upload" },
-  { id: "questions", label: "Remember" },
-  { id: "story",     label: "Your Story" },
+  { id: "upload",    label: "Фото" },
+  { id: "questions", label: "Воспоминания" },
+  { id: "story",     label: "История" },
 ];
 
 const STEP_INDEX: Record<AppStep, number> = {

@@ -22,8 +22,8 @@ export default function PhotoUploader({ onSuccess }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
 
   const validate = (file: File): string | null => {
-    if (!ACCEPTED_TYPES.has(file.type)) return "Only JPEG, PNG, WebP, or GIF files are supported.";
-    if (file.size > MAX_BYTES)          return "File exceeds the 10 MB limit.";
+    if (!ACCEPTED_TYPES.has(file.type)) return "Поддерживаются только файлы JPEG, PNG, WebP или GIF.";
+    if (file.size > MAX_BYTES)          return "Файл превышает ограничение в 10 МБ.";
     return null;
   };
 
@@ -43,7 +43,7 @@ export default function PhotoUploader({ onSuccess }: Props) {
       saveSessionId(session_id);
       onSuccess(questions);
     } catch (err: unknown) {
-      const message = err instanceof Error ? err.message : "Upload failed. Please try again.";
+      const message = err instanceof Error ? err.message : "Не удалось загрузить фото. Попробуйте ещё раз.";
       setError(message);
       setPreview(null);
     } finally {
@@ -78,7 +78,7 @@ export default function PhotoUploader({ onSuccess }: Props) {
         onDragOver={onDragOver}
         onDragLeave={onDragLeave}
         disabled={loading}
-        aria-label="Upload a photo"
+        aria-label="Загрузить фотографию"
         className={[
           "relative flex flex-col items-center justify-center w-full rounded-2xl border-2 border-dashed",
           "transition-colors cursor-pointer select-none overflow-hidden",
@@ -94,7 +94,7 @@ export default function PhotoUploader({ onSuccess }: Props) {
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
             src={preview}
-            alt="Selected photo preview"
+            alt="Предварительный просмотр фото"
             className="absolute inset-0 h-full w-full object-cover"
           />
         ) : (
@@ -102,10 +102,10 @@ export default function PhotoUploader({ onSuccess }: Props) {
             <ImagePlus className="h-10 w-10 text-brown-light" strokeWidth={1.5} />
             <div>
               <p className="text-sm font-medium text-brown-mid">
-                Drop a photo here, or click to browse
+                Перетащите фото сюда или нажмите для выбора
               </p>
               <p className="mt-1 text-xs text-brown-light">
-                JPEG, PNG, WebP, GIF — up to 10 MB
+                JPEG, PNG, WebP, GIF — до 10 МБ
               </p>
             </div>
           </div>
@@ -115,7 +115,7 @@ export default function PhotoUploader({ onSuccess }: Props) {
         {loading && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-cream/80 backdrop-blur-sm">
             <Loader2 className="h-8 w-8 animate-spin text-sepia" />
-            <p className="text-sm font-medium text-brown-mid">Analysing your photo…</p>
+            <p className="text-sm font-medium text-brown-mid">Анализируем фотографию…</p>
           </div>
         )}
       </button>

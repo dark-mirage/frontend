@@ -48,7 +48,7 @@ export default function QuestionForm({ questions, onSubmit, loading = false }: P
             value={values[q.id]}
             onChange={(e) => handleChange(q.id, e.target.value)}
             disabled={loading}
-            placeholder="Share what comes to mind…"
+            placeholder="Поделитесь тем, что приходит на ум…"
             className={[
               "w-full resize-none rounded-xl border px-4 py-3 text-sm text-brown",
               "placeholder:text-brown-light leading-relaxed",
@@ -75,10 +75,10 @@ export default function QuestionForm({ questions, onSubmit, loading = false }: P
         {loading ? (
           <>
             <Loader2 className="h-4 w-4 animate-spin" />
-            Generating your story…
+            Создаём вашу историю…
           </>
         ) : (
-          "Tell my story"
+          "Рассказать мою историю"
         )}
       </button>
     </form>

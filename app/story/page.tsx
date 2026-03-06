@@ -74,10 +74,10 @@ export default function StoryPage() {
 
       <div className="flex flex-col gap-2">
         <h1 className="font-serif text-2xl font-semibold text-brown">
-          Your story
+          Ваша история
         </h1>
         <p className="text-sm text-brown-mid">
-          A personal memory, told in your own words.
+          Личное воспоминание, рассказанное вашими словами.
         </p>
       </div>
 
@@ -93,7 +93,7 @@ export default function StoryPage() {
           onClick={handleStartOver}
           className="self-start text-sm text-brown-light underline underline-offset-4 hover:text-brown-mid transition-colors"
         >
-          Start over with a new photo
+          Начать заново с другим фото
         </button>
       )}
     </div>

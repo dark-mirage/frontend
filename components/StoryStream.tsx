@@ -42,7 +42,7 @@ export default function StoryStream({ story, status, error, onRetry }: Props) {
       {status === "streaming" && !story && (
         <div className="flex items-center gap-3 text-sm text-brown-mid">
           <Loader2 className="h-4 w-4 animate-spin text-sepia" />
-          Writing your story…
+          Пишем вашу историю…
         </div>
       )}
 
@@ -54,14 +54,14 @@ export default function StoryStream({ story, status, error, onRetry }: Props) {
             className="flex items-start gap-2 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-800"
           >
             <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
-            <span>{error ?? "Something went wrong."}</span>
+            <span>{error ?? "Что-то пошло не так."}</span>
           </div>
           <button
             onClick={onRetry}
             className="flex items-center gap-2 self-start rounded-full border border-tan px-5 py-2.5 text-sm font-medium text-brown-mid transition-colors hover:border-tan-dark hover:bg-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sepia"
           >
             <RotateCcw className="h-4 w-4" />
-            Try again
+            Попробовать снова
           </button>
         </div>
       )}
@@ -72,7 +72,7 @@ export default function StoryStream({ story, status, error, onRetry }: Props) {
           onClick={() => navigator.clipboard.writeText(story)}
           className="self-start rounded-full bg-sepia px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-sepia-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sepia"
         >
-          Copy story
+          Скопировать историю
         </button>
       )}
     </div>
