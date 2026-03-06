@@ -27,6 +27,17 @@ export async function fetchQuestions(sessionId: string): Promise<QuestionsRespon
   return handleResponse<QuestionsResponse>(res);
 }
 
+export async function resetStory(sessionId: string): Promise<void> {
+  const res = await fetch(
+    `${BASE_URL}/story/${encodeURIComponent(sessionId)}/reset`,
+    { method: "PATCH" }
+  );
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(`API ${res.status}: ${text}`);
+  }
+}
+
 // Returns the raw Response so the caller can consume the SSE stream.
 export async function postAnswers(sessionId: string, body: StoryRequest): Promise<Response> {
   const res = await fetch(`${BASE_URL}/story/${encodeURIComponent(sessionId)}`, {
